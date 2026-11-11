@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Recommendation</class>
+ <widget class="QWidget" name="Recommendation">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>520</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#Recommendation {
+    background-color: #EAF6FF;
+    font-family: &quot;Segoe UI&quot;;
+}
+
+QLabel#titleLabel {
+    color: #176B9A;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+QLabel#selectLabel {
+    color: #24536B;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+QComboBox#bookComboBox {
+    background-color: #F5FBFF;
+    color: #24536B;
+    border: 1px solid #9CCFEA;
+    border-radius: 7px;
+    padding: 9px;
+    font-size: 14px;
+}
+
+QComboBox#bookComboBox:hover {
+    border: 2px solid #55A9D6;
+}
+
+QPushButton#recommendButton {
+    background-color: #42A5D5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 6px 14px;
+    min-height: 35px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#recommendButton:hover {
+    background-color: #2389BD;
+}
+
+QPushButton#recommendButton:pressed {
+    background-color: #176B9A;
+}
+
+QPushButton#clearButton {
+    background-color: #D9F0FF;
+    color: #176B9A;
+    border: 1px solid #9CCFEA;
+    border-radius: 7px;
+    padding: 6px 14px;
+    min-height: 35px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#clearButton:hover {
+    background-color: #BDE5FA;
+}
+
+QListWidget#recommendationList {
+    background-color: #F7FCFF;
+    color: #24536B;
+    border: 1px solid #C8E5F5;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QListWidget#recommendationList::item {
+    padding: 8px;
+    border-bottom: 1px solid #E1F0F8;
+}
+
+QListWidget#recommendationList::item:selected {
+    background-color: #D9F0FF;
+    color: #176B9A;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>30</number>
+   </property>
+   <property name="topMargin">
+    <number>20</number>
+   </property>
+   <property name="rightMargin">
+    <number>30</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="titleLabel">
+     <property name="text">
+      <string>BOOK RECOMMENDATION</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="selectLabel">
+     <property name="text">
+      <string>Select Book</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QGridLayout" name="gridLayout">
+     <item row="0" column="0">
+      <widget class="QComboBox" name="bookComboBox">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>38</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="recommendButton">
+       <property name="text">
+        <string>Recommend Books</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QListWidget" name="recommendationList">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>150</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="clearButton">
+     <property name="text">
+      <string>Clear</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

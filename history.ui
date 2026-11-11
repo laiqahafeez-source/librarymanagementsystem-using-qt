@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>History</class>
+ <widget class="QWidget" name="History">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#History {
+    background-color: #EAF6FF;
+    font-family: &quot;Segoe UI&quot;;
+}
+
+/* Heading */
+QLabel#label {
+    color: #176B9A;
+    font-size: 26px;
+    font-weight: bold;
+    background: transparent;
+    border: none;
+}
+
+/* Filter buttons */
+QPushButton#pushButton,
+QPushButton#pushButton_2,
+QPushButton#pushButton_3 {
+    background-color: #42A5D5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#pushButton:hover,
+QPushButton#pushButton_2:hover,
+QPushButton#pushButton_3:hover {
+    background-color: #2389BD;
+}
+
+QPushButton#pushButton:pressed,
+QPushButton#pushButton_2:pressed,
+QPushButton#pushButton_3:pressed {
+    background-color: #176B9A;
+}
+
+/* Search */
+QLineEdit#searchInput {
+    background-color: #F5FBFF;
+    color: #24536B;
+    border: 1px solid #9CCFEA;
+    border-radius: 7px;
+    padding: 9px;
+    font-size: 14px;
+}
+
+QLineEdit#searchInput:focus {
+    border: 2px solid #55A9D6;
+}
+
+/* Table */
+QTableWidget#historyTable {
+    background-color: #F7FCFF;
+    alternate-background-color: #EEF7FD;
+    color: #24536B;
+    border: 1px solid #C8E5F5;
+    border-radius: 8px;
+    gridline-color: #E1F0F8;
+    font-size: 14px;
+    selection-background-color: #D9F0FF;
+    selection-color: #176B9A;
+}
+
+QTableWidget#historyTable::item {
+    padding: 8px;
+}
+
+QHeaderView::section {
+    background-color: #42A5D5;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>20</number>
+   </property>
+   <property name="topMargin">
+    <number>15</number>
+   </property>
+   <property name="rightMargin">
+    <number>20</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>Issue And Return History</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonRow">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="pushButton">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>ALL RECORDS</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_2">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Issued</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_3">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Returned</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="searchInput">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>40</height>
+      </size>
+     </property>
+     <property name="placeholderText">
+      <string>Search student or book</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="historyTable">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>150</height>
+      </size>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="columnCount">
+      <number>3</number>
+     </property>
+     <attribute name="horizontalHeaderStretchLastSection">
+      <bool>true</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string>Student Name</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Book Name</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Action</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -4,19 +4,25 @@
 #include <QWidget>
 
 namespace Ui {
-class issuebook;
+class issuebtn;
 }
 
-class issuebook : public QWidget
+class issuebtn : public QWidget
 {
     Q_OBJECT
 
 public:
-    explicit issuebook(QWidget *parent = nullptr);
-    ~issuebook();
+    explicit issuebtn(QWidget *parent = nullptr);
+    ~issuebtn();
+
+signals:
+    void recordAdded();
+
+private slots:
+    void issueBook();
 
 private:
-    Ui::issuebook *ui;
+    Ui::issuebtn *ui;
 };
 
 #endif // ISSUEBOOK_H

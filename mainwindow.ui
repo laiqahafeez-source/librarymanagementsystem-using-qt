@@ -389,7 +389,7 @@ QPushButton:checked {
           <bool>true</bool>
          </property>
         </widget>
-        <widget class="QPushButton" name="pushButton_7">
+        <widget class="QPushButton" name="managebtn">
          <property name="geometry">
           <rect>
            <x>10</x>
@@ -428,11 +428,11 @@ QPushButton:checked {
           <bool>true</bool>
          </property>
         </widget>
-        <widget class="QPushButton" name="pushButton_8">
+        <widget class="QPushButton" name="historybtn">
          <property name="geometry">
           <rect>
-           <x>10</x>
-           <y>150</y>
+           <x>20</x>
+           <y>360</y>
            <width>141</width>
            <height>45</height>
           </rect>
@@ -461,13 +461,13 @@ QPushButton:checked {
 }</string>
          </property>
          <property name="text">
-          <string>🔍Search books</string>
+          <string>🕘History</string>
          </property>
          <property name="checkable">
           <bool>true</bool>
          </property>
         </widget>
-        <widget class="QPushButton" name="pushButton_9">
+        <widget class="QPushButton" name="issuebtn">
          <property name="geometry">
           <rect>
            <x>10</x>
@@ -506,7 +506,7 @@ QPushButton:checked {
           <bool>true</bool>
          </property>
         </widget>
-        <widget class="QPushButton" name="pushButton_10">
+        <widget class="QPushButton" name="returnbtn">
          <property name="geometry">
           <rect>
            <x>10</x>
@@ -545,7 +545,7 @@ QPushButton:checked {
           <bool>true</bool>
          </property>
         </widget>
-        <widget class="QPushButton" name="pushButton_11">
+        <widget class="QPushButton" name="waitinglistbtn">
          <property name="geometry">
           <rect>
            <x>10</x>
@@ -579,6 +579,45 @@ QPushButton:checked {
          </property>
          <property name="text">
           <string>	⏳Waiting List</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="recommendbtn">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>150</y>
+           <width>171</width>
+           <height>45</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    color: white;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+}
+
+QPushButton:hover {
+    background-color: #2563EB;
+    border: 1px solid #60A5FA;
+    border-radius: 10px;
+}
+
+QPushButton:checked {
+    background-color: #2563EB;
+    border: 1px solid #60A5FA;
+    border-radius: 10px;
+}</string>
+         </property>
+         <property name="text">
+          <string>⭐Recommendations</string>
          </property>
          <property name="checkable">
           <bool>true</bool>
@@ -683,7 +722,7 @@ QPushButton:checked {
          <string>📚Total Books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_10">
+       <widget class="QLabel" name="totalbooklbl">
         <property name="geometry">
          <rect>
           <x>20</x>
@@ -697,7 +736,7 @@ QPushButton:checked {
 border: none;</string>
         </property>
         <property name="text">
-         <string>120</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
@@ -758,7 +797,7 @@ border: none;</string>
          <string>✅Avaialable Books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_11">
+       <widget class="QLabel" name="availablelbl">
         <property name="geometry">
          <rect>
           <x>10</x>
@@ -772,7 +811,7 @@ border: none;</string>
 border: none;</string>
         </property>
         <property name="text">
-         <string>90</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
@@ -833,7 +872,7 @@ border: none;</string>
          <string>⏰Overdue books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_16">
+       <widget class="QLabel" name="overduelbl">
         <property name="geometry">
          <rect>
           <x>20</x>
@@ -847,7 +886,7 @@ border: none;</string>
 border: none;</string>
         </property>
         <property name="text">
-         <string>7</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
@@ -908,7 +947,7 @@ border: none;</string>
          <string>⭐Popular books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_13">
+       <widget class="QLabel" name="popularlbl">
         <property name="geometry">
          <rect>
           <x>20</x>
@@ -922,7 +961,7 @@ border: none;</string>
 border: none;</string>
         </property>
         <property name="text">
-         <string>30</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
@@ -989,7 +1028,7 @@ border: none;</string>
          <string>📥Issue Books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_12">
+       <widget class="QLabel" name="issuelbl">
         <property name="geometry">
          <rect>
           <x>10</x>
@@ -1003,7 +1042,7 @@ border: none;</string>
 border: none;</string>
         </property>
         <property name="text">
-         <string>5</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
@@ -1064,7 +1103,7 @@ border: none;</string>
          <string>📥Return Books</string>
         </property>
        </widget>
-       <widget class="QLabel" name="label_14">
+       <widget class="QLabel" name="returnlbl">
         <property name="geometry">
          <rect>
           <x>10</x>
@@ -1078,7 +1117,7 @@ border: none;</string>
 border: none;</string>
         </property>
         <property name="text">
-         <string>4</string>
+         <string>0</string>
         </property>
        </widget>
       </widget>
